@@ -2,7 +2,7 @@ This page aims to be an exhaustive list of performance metrics we'd like to have
 Feel free to add to it.
 
 ## Why we need this list?
-Hopefully in the future we can find a privacy-preserving solution for these, such as using [private aggregation API](https://github.com/patcg-individual-drafts/private-aggregation-api). Collecting the use cases would help us check if the shoe fits.
+Hopefully in the future we can find a privacy-preserving solution for these, such as using [private aggregation API](https://github.com/patcg-individual-drafts/private-aggregation-api) for measurements and [differential privacy](https://w3c.github.io/web-performance/meetings/2023/2023-11-09/index.html) for dimensions. Collecting the use cases would help us check if the shoe fits.
 
 ## The list
 
