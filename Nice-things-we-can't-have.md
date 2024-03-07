@@ -1,0 +1,16 @@
+# Nice things we can't have
+This page aims to be an exhaustive list of performance metrics we'd like to have, but can't because of privacy/security limitations.
+Feel free to add to it.
+
+## Why we need this list?
+Hopefully in the future we can find a privacy-preserving solution for these, such as using [private aggregation API](https://github.com/patcg-individual-drafts/private-aggregation-api). Collecting the use cases would help us check if the shoe fits.
+
+## The list
+
+The feature | Description | Why we can’t report it | Usage
+-- | -- | -- | --
+Cross-origin redirects at start | LCP and navigation timing are affected by cross-origin redirects at the start of the response. | The final document should not be aware of the URLs that redirected to it | Measurement + redirect origins
+Fine-grained memory usage |   | Cross-origin leak  (though this is perhaps Ok with COEP) + fingerprinting? | measurement
+Some aspects of Network downlink |   |   | Dimension
+DNS timing |   | Reveals things about the user’s configuration. Not the site’s data to opt-in to | Dimension
+System load |   | New ancillary data | Dimension
