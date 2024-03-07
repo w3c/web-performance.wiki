@@ -13,3 +13,4 @@ Fine-grained memory usage |   | Cross-origin leak  (though this is perhaps Ok 
 Some aspects of Network downlink |   |   | Dimension
 DNS timing |   | Reveals things about the user’s configuration. Not the site’s data to opt-in to | Dimension
 System load |   | New ancillary data | Dimension
+Frame Presentation Time | More accurate representation of "pixels on screen" | visited links & ancillary data about machine | measurement
