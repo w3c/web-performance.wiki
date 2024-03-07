@@ -1,4 +1,3 @@
-# Nice things we can't have
 This page aims to be an exhaustive list of performance metrics we'd like to have, but can't because of privacy/security limitations.
 Feel free to add to it.
 
