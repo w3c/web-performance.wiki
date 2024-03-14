@@ -16,3 +16,4 @@ System load |   | New ancillary data | Dimension
 Frame Presentation Time | More accurate representation of "pixels on screen" | visited links & ancillary data about machine | measurement
 Battery/power level | Correlate between status of device/user and performance | very private info | dimension
 Multiple redirects in RT | See [this issue](https://github.com/w3c/resource-timing/issues/21) | current TAO semantics don't suffice | measurement
+Various causes of entropy | e.g. extensions, system being busy, cold start | ancillary data | Dimension
