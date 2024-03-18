@@ -17,3 +17,4 @@ Frame Presentation Time | More accurate representation of "pixels on screen" | v
 Battery/power level | Correlate between status of device/user and performance | very private info | dimension
 Multiple redirects in RT | See [this issue](https://github.com/w3c/resource-timing/issues/21) | current TAO semantics don't suffice | measurement
 Various causes of entropy | e.g. extensions, system being busy, cold start | ancillary data | Dimension
+Total page weight | Size of all resources, including cross-origin IFrames | Same-origin policy | measurement
